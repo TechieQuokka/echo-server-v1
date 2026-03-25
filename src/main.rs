@@ -9,7 +9,7 @@ use tokio::sync::Mutex;
 use crate::handler::handle_connection;
 use crate::state::ServerState;
 
-const ADDR: &str = "127.0.0.1:8080";
+const ADDR: &str = "0.0.0.0:55001";
 
 #[tokio::main]
 async fn main() {
